@@ -49,15 +49,15 @@ Detailed test records and reproduction information are retained privately for ve
 
 ### Screenshot 01 — Application Version
 
-[Insert application version screenshot]
+![Webasyst Framework Version](./3.png)
 
-### Screenshot 02 — Vulnerability Evidence
+### Screenshot 02 — POC
 
-[Insert sanitized screenshot demonstrating the observed browser behavior]
+![Webasyst Framework Version](./1.png)
 
-### Screenshot 03 — HTTP Response
+### Screenshot 03 — POC
 
-[Insert sanitized HTTP response screenshot]
+![Webasyst Framework Version](./2.png)
 
 ## 6. Expected Result
 
@@ -104,10 +104,12 @@ The complete security impact, including session hijacking, requires further vali
 
 ## 12. Researcher
 
-**Discovered by:** [Your Name]
+**Discovered by:** Abdullah Al Mahmud Khan (Shakir)
 
 **GitHub:** https://github.com/mahmudkhan-it
 
 ## 13. Disclaimer
 
 This vulnerability was identified during security research in a controlled local environment. The research is intended to improve software security through responsible vulnerability disclosure.
+
+CAN-2026-2045896
